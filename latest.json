@@ -1,7 +1,7 @@
 {
-  "version": "1.1.6",
-  "size": 4038264,
-  "sha256": "a1c8e0cf3a8a7e53e688c5e150068aba800f9d1d6240b3d7f3fba8e06ad9540a",
-  "url": "https://github.com/18886365863/yinji/releases/download/v1.1.6/Yinji-1.1.6.apk",
-  "notes": "新增应用内更新，可查看更新说明、下载进度并调起系统安装。可选启动时检查更新，默认关闭。保留多层水印、40 款滤镜和 30 款边框。"
+  "version": "1.1.7",
+  "size": 4071409,
+  "sha256": "4a7a6f58a964dd639a9bdbb2cc49502c779885a2cf7f63b45596d11d2e08814d",
+  "url": "https://github.com/18886365863/yinji/releases/download/v1.1.7/Yinji-1.1.7.apk",
+  "notes": "首页按日期浏览照片，支持按相册查找、搜索和收藏。轻点照片先看大图，点编辑再进入工作区。工具默认收起，点按展开，上拉查看更多，下拉收起。双指放大查看细节，切换滤镜和边框时保留放大位置。"
 }
